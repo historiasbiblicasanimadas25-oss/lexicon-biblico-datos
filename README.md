@@ -1,4 +1,3 @@
-
 # 📖 Lexicon Bíblico - Datos
 
 Datos bíblicos en hebreo con análisis morfológico completo para la app Lexicon.
@@ -31,27 +30,3 @@ Cada archivo contiene un array de versículos con esta estructura:
     ]
   }
 ]
----
-
-### Paso 4: Verificar que NO Queden Marcadores de Conflicto
-
-**Busca en el archivo:** `Ctrl + F` → busca `<<<<<`
-
-✅ **Si no encuentra nada**, ¡perfecto! No hay más conflictos.
-
-❌ **Si encuentra algo**, elimínalo.
-
----
-
-### Paso 5: Guardar el Archivo
-
-**Presiona:** `Ctrl + S`
-
-🎉 **El nombre del archivo en VS Code debería cambiar de rojo a blanco**, lo que significa que el conflicto se resolvió.
-
----
-
-### Paso 6: En PowerShell, Ejecuta Estos Comandos
-
-```powershell
-cd C:\Users\hugop\OneDrive\Desktop\lexicon-biblico-datos
